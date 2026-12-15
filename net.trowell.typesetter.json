@@ -55,8 +55,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/haydn/typesetter.git",
-                    "tag": "v0.16.8",
-                    "commit": "7577ecfe51bc96d860536a9590244d98f493807d"
+                    "tag": "v0.17.0",
+                    "commit": "52c8ab1151c5b822ba43212152d7993a4a88c562"
                 },
                 {
                   "type": "inline",
